@@ -2,7 +2,7 @@
 
 Maintain the public profile and shared contributor guidance. Run `bash scripts/validate.sh` after changes.
 
-`scripts/voyage.ts` (Bun) redraws the profile from public records: the ship log and commit activity embedded in the andrewwilkinson.io home page, `andrewwilkinson.io/metrics.json` and public GitHub data. It renders `profile/assets/voyage-*.svg` and rewrites the `<!-- v:NAME -->` blocks in `profile/README.md`; `scripts/voyage.config.json` selects the Galleon lanes. `.github/workflows/refresh-profile.yml` runs it daily on `main` and commits only real changes. Keep it identical to the copy in `ADWilkinson/ADWilkinson`, and never hand-type a figure inside a marker. The embedded JetBrains Mono font is SIL OFL (`profile/assets/fonts/OFL.txt`).
+`scripts/voyage.ts` (Bun) redraws the profile from public records: the ship log and commit activity embedded in the andrewwilkinson.io home page, `andrewwilkinson.io/metrics.json` and public GitHub data. It renders `profile/assets/voyage-*.svg` and rewrites the `<!-- v:NAME -->` blocks in `profile/README.md`; `scripts/voyage.config.json` selects the Galleon lanes. `.github/workflows/refresh-profile.yml` runs it daily on `main` and commits only real changes. Keep it identical to the copy in `ADWilkinson/ADWilkinson`, and never hand-type a figure inside a marker.
 
 ## Reuse and attribution
 
