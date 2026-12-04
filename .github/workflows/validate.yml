@@ -1,5 +1,3 @@
-# PR definitions come from the trusted base; the job guard rejects fork heads
-# before runner admission. Trusted PRs check their exact head SHA.
 # GitHub-hosted runners keep this public repository's CI off dappnode.
 name: validate
 on:
@@ -9,7 +7,7 @@ on:
   schedule:
     - cron: 0 7 * * 1
   workflow_dispatch: null
-  pull_request_target:
+  pull_request:
     branches:
       - main
 permissions:
@@ -25,7 +23,7 @@ jobs:
       - name: Checkout with runner git
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          CHECKOUT_SHA: ${{ github.event_name == 'pull_request_target' && github.event.pull_request.head.sha || github.sha }}
+          CHECKOUT_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
         run: |-
           set -euo pipefail
           export GIT_TERMINAL_PROMPT=0
@@ -41,6 +39,9 @@ jobs:
           git checkout --force --detach "$CHECKOUT_SHA"
           git clean -ffdx -e 'node_modules/' -e '**/node_modules/'
           git log -1 --oneline
+      - name: Check embedded profile fonts
+        run: python3 scripts/check-voyage-font.py
+
       - name: Profile contract
         run: bash scripts/validate.sh profile
       - name: Link health
@@ -51,4 +52,4 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash scripts/validate.sh repos
-    if: github.event_name != 'pull_request_target' || github.event.pull_request.head.repo.full_name == github.repository
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
