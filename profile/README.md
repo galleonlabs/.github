@@ -13,7 +13,7 @@ We build [USDCtoFiat](https://usdctofiat.xyz), a USDC cash-out app, plus Peerlyt
 
 - **[USDCtoFiat](https://usdctofiat.xyz)**: cash out USDC on Base to a bank or payment app.<br>**<!-- v:fig:usdctofiat-deposited -->$610k+<!-- /v:fig:usdctofiat-deposited -->** deposited through the app, as of <!-- v:asof:usdctofiat-deposited -->Nov 2026<!-- /v:asof:usdctofiat-deposited -->
 - **[Peerlytics](https://peerlytics.xyz)**: rate and liquidity data for USDCtoFiat, with a Peer protocol explorer.<br>**<!-- v:fig:peerlytics-indexed -->$37M+<!-- /v:fig:peerlytics-indexed -->** in protocol deposits indexed, as of <!-- v:asof:peerlytics-indexed -->Dec 2026<!-- /v:asof:peerlytics-indexed -->
-- **[tokensto.cash](https://tokensto.cash)**: sell spare LLM API capacity for USDC, then cash out through USDCtoFiat.<br>**<!-- v:fig:tokenstocash-tokens -->814M+<!-- /v:fig:tokenstocash-tokens -->** tokens sold, as of <!-- v:asof:tokenstocash-tokens -->Oct 2026<!-- /v:asof:tokenstocash-tokens -->
+- **[tokensto.cash](https://tokensto.cash)**: sell spare LLM API capacity for USDC. Cash out to your bank in the app.
 
 Figures are floors from the [published record](https://andrewwilkinson.io/metrics.json). App deposits are lifetime funding, not current balances.
 
