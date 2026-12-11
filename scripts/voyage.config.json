@@ -1,7 +1,7 @@
 {
   "name": ["Galleon", "Labs"],
   "lines": ["USDC cash-out and market data on Base.", "Open-source tools for DeFi agents."],
-  "lanes": ["USDCtoFiat", "Peerlytics", "tokensto.cash", "HyperGrok", "Boomkin", "crypto-defi-skills"],
+  "lanes": ["USDCtoFiat", "Peerlytics", "tokensto.cash", "HyperGrok", "crypto-defi-skills"],
   "readme": "profile/README.md",
   "assets": "profile/assets",
   "assetBase": "assets",

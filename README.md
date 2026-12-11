@@ -32,7 +32,7 @@ A passing change on `main` is the release. Check the rendered [organisation page
 
 ## Get involved
 
-Start with [Boomkin](https://andrewwilkinson.io/tools/boomkin/) for DeFi research in Claude Code, Codex or Grok Build, or [crypto-defi-skills](https://andrewwilkinson.io/tools/crypto-defi-skills/) for individual skill packs. Bug reports, documentation improvements and focused pull requests are welcome in the relevant repository.
+Start with [HyperGrok](https://andrewwilkinson.io/tools/hypergrok/) for a Hyperliquid trading desk, or [crypto-defi-skills](https://andrewwilkinson.io/tools/crypto-defi-skills/) for individual skill packs. Bug reports, documentation improvements and focused pull requests are welcome in the relevant repository.
 
 These shared files are [MIT licensed](LICENSE). For general feedback, contact [gm@galleonlabs.io](mailto:gm@galleonlabs.io).
 
