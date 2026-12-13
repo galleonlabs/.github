@@ -3,7 +3,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/voyage-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/voyage-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/voyage-wide-dark.svg">
-  <img src="assets/voyage-wide-light.svg" width="100%" alt="Galleon Labs. USDC cash-out and market data on Base, and open-source tools for DeFi agents. An engraved galleon under way, its wake drawn from 47 ship records and 3,251 commits from the last 180 days across the Galleon projects.">
+  <img src="assets/voyage-wide-light.svg" width="100%" alt="Galleon Labs. USDC cash-out and market data on Base, and open-source tools for DeFi agents. An engraved galleon under way, its wake drawn from 49 ship records and 3,255 commits from the last 180 days across the Galleon projects.">
 </picture>
 <!-- /v:hero -->
 
@@ -21,7 +21,7 @@ Figures are floors from the [published record](https://andrewwilkinson.io/metric
 
 Andrew builds and maintains these two projects. Pick the one that fits how you work.
 
-- **[HyperGrok](https://andrewwilkinson.io/tools/hypergrok/)**: a Hyperliquid trading desk for AI agents. Read live market data, review risk and approve trade tickets. Runs in Grok Bot, Claude Code, Cursor, Codex, Gemini CLI and Grok Build. · **<!-- v:stars:galleonlabs/hypergrok-trading-desk -->697<!-- /v:stars:galleonlabs/hypergrok-trading-desk --> stars**
+- **[HyperGrok](https://andrewwilkinson.io/tools/hypergrok/)**: a Hyperliquid trading desk for AI agents. Read live market data, review risk and approve trade tickets. Runs in Grok Bot, Claude Code, Cursor, Codex, Gemini CLI and Grok Build. · **<!-- v:stars:galleonlabs/hypergrok-trading-desk -->704<!-- /v:stars:galleonlabs/hypergrok-trading-desk --> stars**
 - **[crypto-defi-skills](https://andrewwilkinson.io/tools/crypto-defi-skills/)**: give your existing agent a specific task, such as checking an Aave position or comparing swap quotes.
 
 [Sponsor Andrew on GitHub](https://github.com/sponsors/ADWilkinson) to support release testing and updates when protocols change.
@@ -29,11 +29,11 @@ Andrew builds and maintains these two projects. Pick the one that fits how you w
 ## Latest ships
 
 <!-- v:log -->
+- `13 Dec 2026` [crypto-defi-skills: 17 packs updated](<https://github.com/galleonlabs/crypto-defi-skills/releases/tag/galleon-defi-data-skills%400.8.2>)
+- `13 Dec 2026` [HyperGrok 1.10.3 and 1.11.0](<https://github.com/galleonlabs/hypergrok-trading-desk/releases/tag/v1.11.0>)
 - `10 Dec 2026` [HyperGrok passed 650 GitHub stars](<https://github.com/galleonlabs/hypergrok-trading-desk>)
 - `10 Dec 2026` [Peerlytics passed $37M in protocol deposits indexed](<https://peerlytics.xyz>)
 - `2 Dec 2026` [crypto-defi-skills: 2 packs updated](<https://github.com/galleonlabs/crypto-defi-skills/releases/tag/galleon-defi-routing-skills%400.5.2>)
-- `2 Dec 2026` [HyperGrok 1.10.1 and 1.10.2](<https://github.com/galleonlabs/hypergrok-trading-desk/releases/tag/v1.10.2>)
-- `27 Nov 2026` [crypto-defi-skills: routing 0.5.1](<https://github.com/galleonlabs/crypto-defi-skills/releases/tag/galleon-defi-routing-skills%400.5.1>)
 <!-- /v:log -->
 
 ## Peer protocol data
