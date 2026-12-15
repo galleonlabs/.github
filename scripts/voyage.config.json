@@ -1,10 +1,10 @@
 {
   "name": ["Galleon", "Labs"],
-  "lines": ["USDC cash-out and market data on Base.", "Open-source tools for DeFi agents."],
-  "lanes": ["USDCtoFiat", "Peerlytics", "tokensto.cash", "HyperGrok", "crypto-defi-skills"],
+  "lines": ["Open-source tools for DeFi agents.", "Spare AI capacity, sold for USDC."],
+  "lanes": ["tokensto.cash", "HyperGrok", "crypto-defi-skills"],
   "readme": "profile/README.md",
   "assets": "profile/assets",
   "assetBase": "assets",
-  "alt": "Galleon Labs. USDC cash-out and market data on Base, and open-source tools for DeFi agents. An engraved galleon under way, its wake drawn from {ships} ship records and {commits} commits from the last 180 days across the Galleon projects.",
+  "alt": "Galleon Labs. Open-source tools for DeFi agents, and spare AI capacity sold for USDC. An engraved galleon under way, its wake drawn from {ships} ship records and {commits} commits from the last 180 days across its current projects.",
   "logCount": 5
 }
