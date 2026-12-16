@@ -9,7 +9,7 @@
 
 Galleon Labs is [Andrew Wilkinson](https://andrewwilkinson.io)'s studio in London.
 
-- **[HyperGrok](https://andrewwilkinson.io/tools/hypergrok/)**: a Hyperliquid trading desk for AI agents. Research a trade and check the risk. <!-- v:stars:galleonlabs/hypergrok-trading-desk -->728<!-- /v:stars:galleonlabs/hypergrok-trading-desk --> stars.
+- **[HyperGrok](https://andrewwilkinson.io/tools/hypergrok/)**: a Hyperliquid trading desk for AI agents. Research a trade and check the risk. <!-- v:stars:galleonlabs/hypergrok-trading-desk -->732<!-- /v:stars:galleonlabs/hypergrok-trading-desk --> stars.
 - **[crypto-defi-skills](https://andrewwilkinson.io/tools/crypto-defi-skills/)**: agent skills for trading, lending and payments.
 - **[tokensto.cash](https://tokensto.cash)**: sell spare AI model capacity for USDC. <!-- v:fig:tokenstocash-tokens -->814M+<!-- /v:fig:tokenstocash-tokens --> tokens sold.
 
