@@ -1,7 +1,7 @@
 # Security
 
 If you find a vulnerability in a public Galleon Labs repository, or in
-[tokensto.cash](https://tokensto.cash), [usdctofiat](https://usdctofiat.xyz),
+[tokensto.cash](https://tokensto.cash), the Know London guides, [USDCtoFiat](https://usdctofiat.xyz) (a past project),
 or the galleonlabs.io and [andrewwilkinson.io](https://andrewwilkinson.io) sites, report it privately.
 
 Do not open a public issue or pull request.
