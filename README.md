@@ -26,7 +26,7 @@ Run validation before sending a pull request:
 bash scripts/validate.sh
 ```
 
-The check verifies the profile file, its drawing and public URLs. It also uses GitHub's API to confirm that linked Galleon repositories are public, unarchived and named correctly; a successful redirect alone does not establish that. CI runs on changes and daily, since external images and links can break without a repository edit. Add an exception to `scripts/link-allowlist.txt` only when a host blocks automated clients and the link has been verified manually.
+The check verifies the profile file, its drawing and public URLs. It also uses GitHub's API to confirm that linked Galleon repositories are public, unarchived and named correctly; a successful redirect alone does not establish that. CI runs on changes and weekly, since external images and links can break without a repository edit. Add an exception to `scripts/link-allowlist.txt` only when a host blocks automated clients and the link has been verified manually.
 
 A passing change on `main` is the release. Check the rendered [organisation page](https://github.com/galleonlabs) after publishing profile changes.
 
@@ -40,4 +40,4 @@ These shared files are [MIT licensed](LICENSE). For general feedback, contact [g
 
 [MIT licensed](LICENSE), with the copyright and permission notice retained when reusing copies or substantial portions. Created by [Andrew Wilkinson](https://andrewwilkinson.io) and [Galleon Labs](https://github.com/galleonlabs).
 
-See [reuse and attribution](ATTRIBUTION.md) for a ready-to-copy credit line. If Galleon Labs community files helps your work, [a star on the original repository](https://github.com/galleonlabs/.github) is appreciated and entirely optional.
+See [reuse and attribution](ATTRIBUTION.md) for a ready-to-copy credit line. If these community files help your work, [a star on the original repository](https://github.com/galleonlabs/.github) is appreciated and entirely optional.
