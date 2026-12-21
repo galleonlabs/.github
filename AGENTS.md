@@ -2,7 +2,7 @@
 
 Maintain the public profile and shared contributor guidance. Run `bash scripts/validate.sh` after changes.
 
-`scripts/voyage.ts` (Bun) redraws the profile from public records: the ship log and commit activity embedded in the andrewwilkinson.io home page, `andrewwilkinson.io/metrics.json` and public GitHub data. It renders `profile/assets/voyage-*.svg` and rewrites the `<!-- v:NAME -->` blocks in `profile/README.md`; `scripts/voyage.config.json` selects the Galleon lanes. `.github/workflows/refresh-profile.yml` runs it daily on `main` and commits only real changes. Keep it identical to the copy in `ADWilkinson/ADWilkinson`, and never hand-type a figure inside a marker.
+`scripts/voyage.ts` (Bun) redraws the profile from public records: the ship log and commit activity embedded in the andrewwilkinson.io home page, `andrewwilkinson.io/metrics.json` and public GitHub data. It redraws the words, latest ship and floats in `profile/assets/voyage-*.svg` and rewrites the `<!-- v:NAME -->` blocks in `profile/README.md`; `scripts/voyage.config.json` selects the Galleon lanes. `.github/workflows/refresh-profile.yml` runs it daily on `main` and commits only real changes. The sea and galleon are andrewwilkinson.io's own scene: after the site's ship or `scripts/layout.ts` changes, run `bun scripts/scene.ts && bun scripts/voyage.ts` with `personal-website` checked out beside this repo. Keep `voyage.ts`, `layout.ts` and `scene.ts` identical to the copies in `ADWilkinson/ADWilkinson`, and never hand-type a figure inside a marker.
 
 ## Reuse and attribution
 
