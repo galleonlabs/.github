@@ -3,7 +3,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/voyage-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/voyage-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/voyage-wide-dark.svg">
-  <img src="assets/voyage-wide-light.svg" width="100%" alt="Galleon Labs. DeFi tools, London guides and spare AI capacity sold for USDC. An engraved galleon under way, its wake drawn from 47 ship records and 2,446 Galleon Labs commits from the last 180 days across its current projects. Latest ship · 20 Dec 2026 · crypto-defi-skills: 16 packs updated.">
+  <img src="assets/voyage-wide-light.svg" width="100%" alt="Galleon Labs. DeFi tools, London guides and spare AI capacity sold for USDC. An engraved galleon under way, its wake drawn from 47 ship records and 2,499 Galleon Labs commits from the last 180 days across its current projects. Latest ship · 20 Dec 2026 · crypto-defi-skills: 16 packs updated.">
 </picture>
 <!-- /v:hero -->
 
